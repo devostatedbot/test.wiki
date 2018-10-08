@@ -26,7 +26,7 @@ This command accesses the HLAE / AfxHookSource streams system.
 
 # Example
 
-### We'll remove the Volumetric Lighting at Toxic at de_Cache from the Depth Passes as an example.
+We'll remove the Volumetric Lighting at Toxic on de_Cache from the Depth Passes as an example.
 
 ## 1. Go to the Object that you want to remove.
-![Go to the Object that you want to remove.](http://thatnwp.com/AFX/Depth1.png)
+![](http://thatnwp.com/AFX/Depth1.png)
