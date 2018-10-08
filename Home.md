@@ -47,7 +47,7 @@ Commands:
 ```
 mirv_streams edit myDepth picker
 ```
-![Enable Picker](http://thatnwp.com/AFX/Depth123.png)
+![Enable Picker](http://thatnwp.com/AFX/Depth13.png)
 
 ### 4. Use the Picker
 
