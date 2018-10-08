@@ -39,7 +39,7 @@ Commands:
 
  mirv_streams preview myDepth
 ```
-![Enable and Preview Depth Stream.](http://thatnwp.com/AFX/Depth22.png)
+![Enable and Preview Depth Stream.](http://thatnwp.com/AFX/Depth2.png)
 
 ### 3. Enable Picker
 
