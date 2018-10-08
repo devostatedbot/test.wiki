@@ -31,7 +31,7 @@ We'll remove the Volumetric Lighting at Toxic on de_Cache from the Depth Passes 
 ### 1. Go to the Object that you want to remove.
 ![Go to the Object that you want to remove.](http://thatnwp.com/AFX/Depth1.png)
 
-### 2. Enable and Preview Depth Stream.
+### 2. Enable and Preview Depth Stream
 
 Commands:
 ```
@@ -40,3 +40,26 @@ Commands:
  mirv_streams preview myDepth
 ```
 ![Enable and Preview Depth Stream.](http://thatnwp.com/AFX/Depth2.png)
+
+### 3. Enable Picker
+
+Commands:
+```
+mirv_streams edit myDepth picker
+```
+![Enable Picker](http://thatnwp.com/AFX/Depth3.png)
+
+### 4. Use the Picker
+
+We basically search for the object by answering the question "Do you see it?".
+The object or it's material mostlikely won't be found by the first try. 
+* 1 = Visible
+* 0 = NOT Visible
+
+Commands
+```
+mirv_streams edit myDepth picker mat 1
+
+mirv_streams edit myDepth picker mat 0
+```
+
