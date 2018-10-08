@@ -29,7 +29,7 @@ This command accesses the HLAE / AfxHookSource streams system.
 We'll remove the Volumetric Lighting at Toxic on de_Cache from the Depth Passes as an example.
 
 ### 1. Go to the Object that you want to remove.
-![Go to the Object that you want to remove.](http://thatnwp.com/AFX/Depth1.png)
+![Go to the Object that you want to remove.](http://thatnwp.com/AFX/Depth11.png)
 
 ### 2. Enable and Preview Depth Stream
 
@@ -39,7 +39,7 @@ Commands (in order):
 
  mirv_streams preview myDepth
 ```
-![Enable and Preview Depth Stream.](http://thatnwp.com/AFX/Depth2.png)
+![Enable and Preview Depth Stream.](http://thatnwp.com/AFX/Depth12.png)
 
 ### 3. Enable Picker
 
@@ -47,7 +47,7 @@ Commands:
 ```
 mirv_streams edit myDepth picker
 ```
-![Enable Picker](http://thatnwp.com/AFX/Depth3.png)
+![Enable Picker](http://thatnwp.com/AFX/Depth13.png)
 
 ### 4. Use the Picker
 
@@ -70,7 +70,7 @@ mirv_streams edit myDepth picker stop
 ### 5. Material Name
 The name of the material will be found a few lines over the red "Material Determined" message.
 In our example it's "effects/trainsky"
-![Material Name](http://thatnwp.com/AFX/Depth5.png)
+![Material Name](http://thatnwp.com/AFX/Depth15.png)
 
 ### 6. Add an Action Filter.
 The Action Filter will make the Material of the Volumetric Lighting invisible on the Depth Stream.
@@ -82,4 +82,4 @@ Commands:
 ```
 mirv_streams edit myDepth actionFilter add "effects/trainsky" noDraw
 ```
-![Add an Action Filter.](http://thatnwp.com/AFX/Depth6.png)
+![Add an Action Filter.](http://thatnwp.com/AFX/Depth16.png)
