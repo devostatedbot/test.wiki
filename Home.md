@@ -3,3 +3,30 @@ This command accesses the HLAE / AfxHookSource streams system.
 # Supported Games
 
 * Counter-Strike: Global Offensive
+
+# Commands
+
+```
+ mirv_streams add depth myDepth
+
+ mirv_streams preview myDepth
+
+ mirv_streams edit myDepth picker
+
+ mirv_streams edit myDepth picker mat 1
+
+ mirv_streams edit myDepth picker mat 0
+
+ mirv_streams edit myDepth picker print
+
+ mirv_streams edit myDepth picker stop
+
+ mirv_streams edit myDepth actionFilter add "effects/trainsky" noDraw
+```
+
+# Example
+
+## We'll remove the Volumetric Lighting at Toxic at de_Cache from the Depth Passes as an example.
+
+* 1. Go to the Object which you want to remove. 
+![](http://thatnwp.com/AFX/Depth(1).png)
